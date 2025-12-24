@@ -1,0 +1,10 @@
+# Ignore the dataset (too large for GitHub)
+data/
+
+# Ignore python cache files
+__pycache__/
+*.pyc
+
+# Ignore system files
+.DS_Store
+Thumbs.db
